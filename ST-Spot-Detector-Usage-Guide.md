@@ -5,25 +5,25 @@
 >NOTE: A mouse is preferred over a trackpad for better usability, but is not required.
 
 ### Step One: Uploading Images
+>NOTE: This tool has been designed to work on images taken directly from the ST protocol and neither scaled down nor rotated. The images may however, be cropped, as long as the outer frame is intact. Images that have been adjusted in any other way are not guaranteed to provide results.
+
 1. Select the desired Cy3 fluorescent image to undergo spot detection.
 
-    >NOTE: The image may be cropped with the outer frame intact, but it must not be scaled down or rotated.
+2. An HE image may also be uploaded if tissue detection is desired. This step is optional.
 
-2. An HE image may also be uploaded if tissue detection is desired.
-
-    >NOTE: The two images must be aligned.
+    >NOTE: The HE image must be aligned to the Cy3 image in order to make sure the desired spots correspond correctly to the tissue regions.
 
 3. Click "Upload Image" (takes a minute or two).
 
 ![](http://hej.kim/st/upload.png)
 
-### Step Two: Spot detection
+### Step Two: Spot Detection
 
 1. Drag the lines to onto the outer "frame" of the spots, making sure that the lines intersect through approximately the middle of the spots.
 
     >NOTE: Move around the image with right-click (or Ctrl+click). Use the scroll-wheel or the zoom buttons to zoom.
 
-2. Click "Detect Spots" (takes a minute or two).
+2. Click "Detect Spots" (takes approximately 30 seconds).
 
 ![](http://hej.kim/st/detection.png)
 
@@ -48,3 +48,20 @@
     4. Click "Export Spot Data".
         
     ![](http://hej.kim/st/export.png)
+
+### Step Four: Data 
+The exported data is available as a tab-delimited file with one of the two following formats:
+    Adjusted array:
+    x_original  y_original  x_adjusted  y_adjusted
+    x_adjusted and y_adjusted are numbers with positions relative to where they should be in the array.
+    For example:
+    3   4   3.1 3.95
+    For the spot in the array at (3, 4) its x coordinate is actually located 10% closer to the x coordinate 4, whereas its y coordinate is 5% closer to the y coordinate 3.
+
+    Pixel coordinates:
+    x_original  y_original  x_adjusted_pixel  y_adjusted_pixel
+    x_adjusted_pixel and y_adjusted_pixel are the pixel coordinates of the spot on the image.
+    For example:
+    3   4   510 780
+    The spot in the array at (3, 4) is located at the pixel coordinates 510, 780 on the image.
+
