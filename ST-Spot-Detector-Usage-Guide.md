@@ -1,4 +1,4 @@
-## A Guide to Using the [Spatial Transcriptomics](https://www.spatialtranscriptomics.com/) Spot Detector
+## A Guide to Using the [Spatial Transcriptomics](https://www.spatialtranscriptomicsresearch.org/) Spot Detector
 
 >NOTE: A modern browser with HTML5 support is required. Latest versions of Chrome, Firefox and Safari should work. JavaScript must be enabled.
 
