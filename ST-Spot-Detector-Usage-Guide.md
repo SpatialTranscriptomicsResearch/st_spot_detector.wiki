@@ -5,7 +5,7 @@
 >NOTE: A mouse is preferred over a trackpad for better usability, but is not required.
 
 ### Step One: Uploading Images
->NOTE: This tool has been designed to work on images taken directly from the ST protocol and neither scaled down nor rotated. The images may however, be cropped, as long as the outer frame is intact. Images that have been adjusted in any other way are not guaranteed to provide results.
+>NOTE: This tool has been optimized to work on images taken directly from the ST protocol. The images may be rotated 180° and they may be cropped, as long as the outer frame is intact. Images that have been scaled down to 40% from the original may work but can not be guaranteed to provide results.
 
 1. Select the desired Cy3 fluorescent image to undergo spot detection.
 
