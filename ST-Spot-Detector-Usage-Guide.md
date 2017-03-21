@@ -11,7 +11,7 @@
 
 2. An HE image may also be uploaded if tissue detection is desired. This step is optional.
 
-    >NOTE: The HE image must be aligned to the Cy3 image in order to make sure the desired spots correspond correctly to the tissue regions.
+    >NOTE: The HE image must be aligned to the Cy3 image in order to make sure the desired spots correspond correctly to the tissue regions. This can easily be performed by overlaying both images and doing the necessary transformations so the spots in the Cy3 image match the visible spots in the HE image (this can be done with most of the most used image editing software).
 
 3. Click "Upload Image" (takes a minute or two).
 
