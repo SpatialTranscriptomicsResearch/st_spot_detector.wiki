@@ -84,7 +84,8 @@ array coordinates to pixel coordinates. This matrix is useful for plotting the d
     ```
     a11 a12 a13 a21 a22 a23 a31 32 a33
     ```
-    Each element correspond to a cell of the 3x3 affine matrix transformation to go from array coordinates to pixel coordinates
+
+Each element correspond to a cell of the 3x3 affine matrix transformation to go from array coordinates to pixel coordinates
 
 ## Step Five: Data conversion and visualization
 
@@ -95,7 +96,8 @@ The script "adjust_matrix_coordinates.py" of the [ST Analysis](https://github.co
 
     ```
     adjust_matrix_coordinates.py --coordinates-file new_array_coordinates.txt --outfile new_stdata.tsv --counts-matrix stdata.tsv
-    ````
-    This will generate a new matrix (new_stdata.tsv) that only contain the spots present in the output of the ST Spots detector (in array coordinates) and with the adjusted coordinates.
+    ```
 
-One can then use the 3x3 affine matrix file to plot the that onto the tissue image (HE) using the [ST Viewer](https://github.com/SpatialTranscriptomicsResearch/st_viewer), the [ST Analysis](https://github.com/SpatialTranscriptomicsResearch/st_analysis) or your own scripts. 
+This will generate a new matrix (new_stdata.tsv) that only contain the spots present in the output of the ST Spots detector (in array coordinates) and with the adjusted coordinates.
+
+One can then use the 3x3 affine matrix file to plot the data onto the tissue image (HE) using the [ST Viewer](https://github.com/SpatialTranscriptomicsResearch/st_viewer), the [ST Analysis](https://github.com/SpatialTranscriptomicsResearch/st_analysis) or your own scripts. 
