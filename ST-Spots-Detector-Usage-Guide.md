@@ -1,4 +1,4 @@
-## A Guide to Using the [Spatial Transcriptomics](http://www.spatialtranscriptomicsresearch.org/) Spot Detector
+## A Guide to Using the [Spatial Transcriptomics](http://www.spatialtranscriptomicsresearch.org/) Spots Detector
 
 >NOTE: A modern browser with HTML5 support is required. Latest versions of Chrome, Firefox and Safari should work. JavaScript must be enabled.
 
@@ -49,8 +49,8 @@
         
     ![](http://hej.kim/st/export.png)
 
-### Step Four: Data 
-The exported data is available as a tab-delimited file with one of the two following formats, adjusted array or pixel coordinates:
+### Step Four: Output Data Formats
+The exported data is available a tab-delimited file with one of the two following formats, adjusted array or pixel coordinates:
 
 1. Adjusted array:
     ```
@@ -77,3 +77,25 @@ The exported data is available as a tab-delimited file with one of the two follo
     ```
     3   4   510 780
     ```
+
+It is also possible to export a file that contains a 3x3 affine transformation matrix that allows to convert
+array coordinates to pixel coordinates. This matrix is useful for plotting the data onto the HE image. 
+ 
+    ```
+    a11 a12 a13 a21 a22 a23 a31 32 a33
+    ```
+    Each element correspond to a cell of the 3x3 affine matrix transformation to go from array coordinates to pixel coordinates
+
+## Step Five: Data conversion and visualization
+
+The exported adjusted array coordinates of the selected spots (for instance under the tissue) can be used
+to adjust a ST Dataset generated with the [ST Pipeline](https://github.com/SpatialTranscriptomicsResearch/st_pipeline).
+
+The script "adjust_matrix_coordinates.py" of the [ST Analysis](https://github.com/SpatialTranscriptomicsResearch/st_analysis) package can be used to adjust the output of the ST Pipeline (matrix in TSV format) as follows:
+
+    ```
+    adjust_matrix_coordinates.py --coordinates-file new_array_coordinates.txt --outfile new_stdata.tsv --counts-matrix stdata.tsv
+    ````
+    This will generate a new matrix (new_stdata.tsv) that only contain the spots present in the output of the ST Spots detector (in array coordinates) and with the adjusted coordinates.
+
+One can then use the 3x3 affine matrix file to plot the that onto the tissue image (HE) using the [ST Viewer](https://github.com/SpatialTranscriptomicsResearch/st_viewer), the [ST Analysis](https://github.com/SpatialTranscriptomicsResearch/st_analysis) or your own scripts. 
