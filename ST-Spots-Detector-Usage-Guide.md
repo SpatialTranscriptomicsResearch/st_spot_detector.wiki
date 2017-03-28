@@ -81,9 +81,7 @@ The exported data is available a tab-delimited file with one of the two followin
 It is also possible to export a file that contains a 3x3 affine transformation matrix that allows to convert
 array coordinates to pixel coordinates. This matrix is useful for plotting the data onto the HE image. 
  
-    ```
     a11 a12 a13 a21 a22 a23 a31 32 a33
-    ```
 
 Each element correspond to a cell of the 3x3 affine matrix transformation to go from array coordinates to pixel coordinates
 
@@ -94,9 +92,7 @@ to adjust a ST Dataset generated with the [ST Pipeline](https://github.com/Spati
 
 The script "adjust_matrix_coordinates.py" of the [ST Analysis](https://github.com/SpatialTranscriptomicsResearch/st_analysis) package can be used to adjust the output of the ST Pipeline (matrix in TSV format) as follows:
 
-    ```
     adjust_matrix_coordinates.py --coordinates-file new_array_coordinates.txt --outfile new_stdata.tsv --counts-matrix stdata.tsv
-    ```
 
 This will generate a new matrix (new_stdata.tsv) that only contain the spots present in the output of the ST Spots detector (in array coordinates) and with the adjusted coordinates.
 
