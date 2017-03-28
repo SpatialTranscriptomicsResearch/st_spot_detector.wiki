@@ -1,5 +1,7 @@
 ## A Guide to Using the [Spatial Transcriptomics](http://www.spatialtranscriptomicsresearch.org/) Spots Detector
 
+This tool allows, trough a smooth, neat and intuitive web interface, to detect and export the coordinates of the spots of a ST Dataset for correct visualization of the data.
+
 >NOTE: A modern browser with HTML5 support is required. Latest versions of Chrome, Firefox and Safari should work. JavaScript must be enabled.
 
 >NOTE: A mouse is preferred over a trackpad for better usability, but is not required.
@@ -85,7 +87,7 @@ array coordinates to pixel coordinates. This matrix is useful for plotting the d
 
 Each element correspond to a cell of the 3x3 affine matrix transformation to go from array coordinates to pixel coordinates
 
-## Step Five: Data conversion and visualization
+## Final Step: Data conversion and visualization
 
 The exported adjusted array coordinates of the selected spots (for instance under the tissue) can be used
 to adjust a ST Dataset generated with the [ST Pipeline](https://github.com/SpatialTranscriptomicsResearch/st_pipeline).
