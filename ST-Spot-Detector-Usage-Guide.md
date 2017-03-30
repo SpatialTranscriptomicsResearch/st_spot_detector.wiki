@@ -1,4 +1,4 @@
-## A Guide to Using the [Spatial Transcriptomics](http://www.spatialtranscriptomicsresearch.org/) Spots Detector
+## A Guide to Using the [Spatial Transcriptomics](http://www.spatialtranscriptomicsresearch.org/) Spot Detector
 
 This tool allows, trough a smooth, neat and intuitive web interface, to detect and export the coordinates of the spots of a ST Dataset for correct visualization of the data.
 
