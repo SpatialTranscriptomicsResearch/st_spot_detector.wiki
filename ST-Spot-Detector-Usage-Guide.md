@@ -70,9 +70,9 @@ The exported data is available a tab-delimited file formatted as so:
 
     x   y   new_x   new_y   pixel_x pixel_y
 
-    x and y are the original spot coordinates
-    new_x and new_y are numbers with positions relative to where they should be in the array.
-    pixel_x and pixel_y are the pixel coordinates of the spot on the image.
+x and y are the original spot coordinates
+new_x and new_y are numbers with positions relative to where they should be in the array.
+pixel_x and pixel_y are the pixel coordinates of the spot on the image.
     
 For example:
 
