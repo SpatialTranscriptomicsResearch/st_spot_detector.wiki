@@ -22,6 +22,16 @@ This tool allows, through a smooth, neat and intuitive web interface, the detect
 ### Step Two: Image Alignment
 >NOTE: If a HE image was not uploaded and/or the images are previously aligned then this step may be skipped.
 
+1. Selected layer adjustment:
+    1. Select which layer to adjust by clicking on the desired layer button (HE is chosen by default)
+    2. Move the selected layer around with left-click.
+    3. Pan around the images with right-click (or Ctrl+click).
+        Use the scroll-wheel or the zoom buttons to zoom.
+    4. Adjust opacity, brightness, contrast using the sliders or tick the checkbox to apply an equalize filter (may help to see the spots).
+
+2. Click on the spot detection tab button (eye icon) when finished.
+
+![](http://hej.kim/st/alignment.png)
 
 ### Step Three: Spot Detection
 
