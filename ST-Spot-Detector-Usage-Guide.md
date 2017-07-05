@@ -1,17 +1,19 @@
 ## A Guide to Using the [Spatial Transcriptomics](http://www.spatialtranscriptomicsresearch.org/) Spot Detector
 
+This tool allows, through a smooth, neat and intuitive web interface, the detection and export of the spot coordinates of a ST Dataset for correct visualization of the data.
+
 >NOTE: A modern browser with HTML5 support is required. Latest versions of Chrome, Firefox and Safari should work. JavaScript must be enabled.
 
 >NOTE: A mouse is preferred over a trackpad for better usability, but is not required.
 
 ### Step One: Uploading Images
->NOTE: This tool has been designed to work on images taken directly from the ST protocol and neither scaled down nor rotated. The images may however, be cropped, as long as the outer frame is intact. Images that have been adjusted in any other way are not guaranteed to provide results.
+>NOTE: This tool has been optimized to work on images taken directly from the ST protocol. The images may be rotated 180° and they may be cropped, as long as the outer frame is intact. Images that have been scaled down to 40% from the original may work but can not be guaranteed to provide results.
 
 1. Select the desired Cy3 fluorescent image to undergo spot detection.
 
 2. An HE image may also be uploaded if tissue detection is desired. This step is optional.
 
-    >NOTE: The HE image must be aligned to the Cy3 image in order to make sure the desired spots correspond correctly to the tissue regions.
+    >NOTE: The HE image must be aligned to the Cy3 image in order to make sure the desired spots correspond correctly to the tissue regions. This can easily be performed by overlaying both images and doing the necessary transformations so the spots in the Cy3 image match the visible spots in the HE image (this can be done with most of the most used image editing software).
 
 3. Click "Upload Image" (takes a minute or two).
 
@@ -53,8 +55,8 @@
         
     ![](http://hej.kim/st/export.png)
 
-### Step Five: Data 
-The exported data is available as a tab-delimited file with one of the two following formats, adjusted array or pixel coordinates:
+### Step Five: Output Data Formats
+The exported data is available a tab-delimited file with one of the two following formats, adjusted array or pixel coordinates:
 
 1. Adjusted array:
     ```
@@ -81,3 +83,23 @@ The exported data is available as a tab-delimited file with one of the two follo
     ```
     3   4   510 780
     ```
+
+It is also possible to export a file that contains a 3x3 affine transformation matrix that allows to convert
+array coordinates to pixel coordinates. This matrix is useful for plotting the data onto the HE image. 
+ 
+    a11 a12 a13 a21 a22 a23 a31 32 a33
+
+Each element correspond to a cell of the 3x3 affine matrix transformation to go from array coordinates to pixel coordinates
+
+## Final Step: Data conversion and visualization
+
+The exported adjusted array coordinates of the selected spots (for instance under the tissue) can be used
+to adjust a ST Dataset generated with the [ST Pipeline](https://github.com/SpatialTranscriptomicsResearch/st_pipeline).
+
+The script "adjust_matrix_coordinates.py" of the [ST Analysis](https://github.com/SpatialTranscriptomicsResearch/st_analysis) package can be used to adjust the output of the ST Pipeline (matrix in TSV format) as follows:
+
+    adjust_matrix_coordinates.py --coordinates-file new_array_coordinates.txt --outfile new_stdata.tsv --counts-matrix stdata.tsv
+
+This will generate a new matrix (new_stdata.tsv) that only contain the spots present in the output of the ST Spots detector (in array coordinates) and with the adjusted coordinates.
+
+One can then use the 3x3 affine matrix file to plot the data onto the tissue image (HE) using the [ST Viewer](https://github.com/SpatialTranscriptomicsResearch/st_viewer), the [ST Analysis](https://github.com/SpatialTranscriptomicsResearch/st_analysis) or your own scripts. 
