@@ -17,7 +17,11 @@
 
 ![](http://hej.kim/st/upload.png)
 
-### Step Two: Spot Detection
+### Step Two: Image Alignment
+>NOTE: If a HE image was not uploaded and/or the images are previously aligned then this step may be skipped.
+
+
+### Step Three: Spot Detection
 
 1. Drag the lines to onto the outer "frame" of the spots, making sure that the lines intersect through approximately the middle of the spots.
 
@@ -27,7 +31,7 @@
 
 ![](http://hej.kim/st/detection.png)
 
-### Step Three: Spot Adjustment
+### Step Four: Spot Adjustment
 1. The detected spots are initially shown in semi-transparent red.
     The color and opacity may be adjusted to your preference.
 2. Navigation:
@@ -49,7 +53,7 @@
         
     ![](http://hej.kim/st/export.png)
 
-### Step Four: Data 
+### Step Five: Data 
 The exported data is available as a tab-delimited file with one of the two following formats, adjusted array or pixel coordinates:
 
 1. Adjusted array:
