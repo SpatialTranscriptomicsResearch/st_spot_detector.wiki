@@ -67,9 +67,9 @@ This tool allows, through a smooth, neat and intuitive web interface, the detect
 
 ### Step Five: Output Data Formats
 The exported data is available a tab-delimited file formatted as so:
-    ```
+
     x   y   new_x   new_y   pixel_x pixel_y
-    ```
+
     x and y are the original spot coordinates
     new_x and new_y are numbers with positions relative to where they should be in the array.
     pixel_x and pixel_y are the pixel coordinates of the spot on the image.
@@ -78,9 +78,9 @@ For example:
 
 For the spot in the array at (3, 4) its x coordinate is actually located 10% closer to the x coordinate 4, whereas its y coordinate is 5% closer to the y coordinate 3.
 On the image it is located at the pixel coordinates 510, 780.
-    ```
+
     3   4   3.1 3.95  510   780
-    ```
+
 
 It is also possible to export a file that contains a 3x3 affine transformation matrix that allows to convert
 array coordinates to pixel coordinates. This matrix is useful for plotting the data onto the HE image. 
