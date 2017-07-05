@@ -1,6 +1,6 @@
 ## A Guide to Using the [Spatial Transcriptomics](http://www.spatialtranscriptomicsresearch.org/) Spot Detector
 
-This tool allows, trough a smooth, neat and intuitive web interface, to detect and export the coordinates of the spots of a ST Dataset for correct visualization of the data.
+This tool allows, through a smooth, neat and intuitive web interface, to detect and export the coordinates of the spots of a ST Dataset for correct visualization of the data.
 
 >NOTE: A modern browser with HTML5 support is required. Latest versions of Chrome, Firefox and Safari should work. JavaScript must be enabled.
 
