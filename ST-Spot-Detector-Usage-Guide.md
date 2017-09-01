@@ -7,13 +7,11 @@ This tool allows, through a smooth, neat and intuitive web interface, the detect
 >NOTE: A mouse is preferred over a trackpad for better usability, but is not required.
 
 ### Step One: Uploading Images
->NOTE: This tool has been optimized to work on images taken directly from the ST protocol. The images may be rotated 180° and they may be cropped, as long as the outer frame is intact. Images that have been scaled down to 40% from the original may work but can not be guaranteed to provide results.
+>NOTE: This tool has been optimized to work on images taken directly from the ST protocol. The images must be rotated so that the frame cluster appears at the top left of the images. They may also be cropped, as long as the outer frame is intact. Images that have been scaled down up to 40% from the original may work but can not be guaranteed to provide results.
 
 1. Select the desired Cy3 fluorescent image to undergo spot detection.
 
-2. An HE image may also be uploaded if tissue detection is desired. This step is optional.
-
-    >NOTE: The HE image must be aligned to the Cy3 image in order to make sure the desired spots correspond correctly to the tissue regions. This can easily be performed by overlaying both images and doing the necessary transformations so the spots in the Cy3 image match the visible spots in the HE image (this can be done with most of the most used image editing software).
+2. An HE bright field image may also be uploaded if tissue detection is desired. This step is optional.
 
 3. Click "Upload Image" (takes a minute or two).
 
@@ -39,7 +37,7 @@ This tool allows, through a smooth, neat and intuitive web interface, the detect
 
     >NOTE: Move around the image with right-click (or Ctrl+click). Use the scroll-wheel or the zoom buttons to zoom.
 
-2. Click "Detect Spots" (takes approximately 30 seconds).
+2. Click "Detect Spots" (takes approximately 15 seconds).
 
 ![](http://hej.kim/st/detection.png)
 
@@ -68,11 +66,12 @@ This tool allows, through a smooth, neat and intuitive web interface, the detect
 ### Step Five: Output Data Formats
 The exported data is available a tab-delimited file formatted as so:
 
-    x   y   new_x   new_y   pixel_x pixel_y
+    x   y   new_x   new_y   pixel_x pixel_y    selected_flag
 
 x and y are the original spot coordinates
 new_x and new_y are numbers with positions relative to where they should be in the array.
 pixel_x and pixel_y are the pixel coordinates of the spot on the image.
+selected_flag is not present if only the selection has been exported. In the case that all spots have been exported, the flag 1 if the spot has been selected; 0 otherwise.
     
 For example:
 
