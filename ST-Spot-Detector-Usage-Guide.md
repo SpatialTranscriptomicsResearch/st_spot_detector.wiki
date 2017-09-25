@@ -93,7 +93,7 @@ Each element correspond to a cell of the 3x3 affine matrix transformation to go 
 The exported adjusted array coordinates of the selected spots (for instance under the tissue) can be used
 to adjust a ST Dataset generated with the [ST Pipeline](https://github.com/SpatialTranscriptomicsResearch/st_pipeline).
 
-The script "adjust_matrix_coordinates.py" of the [ST Analysis](https://github.com/SpatialTranscriptomicsResearch/st_analysis) package can be used to adjust the output of the ST Pipeline (matrix in TSV format) as follows:
+The script "adjust_matrix_coordinates.py" of the [ST Pipeline](https://github.com/SpatialTranscriptomicsResearch/st_pipeline) package can be used to adjust the output of the ST Pipeline (matrix in TSV format) as follows:
 
     adjust_matrix_coordinates.py --coordinates-file new_array_coordinates.txt --outfile new_stdata.tsv --counts-matrix stdata.tsv
 
