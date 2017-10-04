@@ -64,13 +64,18 @@ This tool allows, through a smooth, neat and intuitive web interface, the detect
     ![](http://hej.kim/st/export.png)
 
 ### Step Five: Output Data Formats
-The exported data is available a tab-delimited file formatted as so:
+The exported data is available a tab-delimited file formatted as so (for the selected spots):
 
-    x   y   new_x   new_y   pixel_x pixel_y    selected_flag
+    x   y   new_x   new_y   pixel_x pixel_y 
 
 x and y are the original spot coordinates
 new_x and new_y are numbers with positions relative to where they should be in the array.
 pixel_x and pixel_y are the pixel coordinates of the spot on the image.
+
+Alternatively, you can export all the spots (whether they are selected or not) so then the format will be:
+
+    x   y   new_x   new_y   pixel_x pixel_y   selected_flag
+
 selected_flag is not present if only the selection has been exported. In the case that all spots have been exported, the flag 1 if the spot has been selected; 0 otherwise.
     
 For example:
