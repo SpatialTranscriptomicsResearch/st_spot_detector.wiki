@@ -15,8 +15,8 @@ This tool allows, through a smooth, neat and intuitive web interface, the detect
 
 3. Click "Upload Image" (takes few minutes since all the computation and spot detection will be performed in the background. The ST Spot detector will show the operation being performed and the remaining time).
 
-![](images/menu.png)
-![](images/upload.png)
+[[images/menu.png]]
+[[images/upload.png]]
 
 ### Step Two: Image Alignment
 >NOTE: If a HE image was not uploaded and/or the images are previously aligned then this step may be skipped.
@@ -35,7 +35,7 @@ able to align both images.
 
 2. Click on the spot adjustment tab button (tab and pen icon) when finished.
 
-![](images/alignment.png)
+[[images/alignment.png]]
 
 ### Step Three: Spot Adjustment
 Here you can remove wrongly detected spots, add manually un-detected spots and change
@@ -43,7 +43,7 @@ any spot assignation if the assignation is wrong or more than one spot is assign
 grid (array) position. The grid can be seen in white and you can switch between the HE and Cy3 images
 using the control on the bottom left. A spot that has a wrong assignation will have a red line. 
 
-![](images/adjustment.png)
+[[images/adjustment.png]]
 
 1. The detected spots are initially shown in semi-transparent blue.
 2. Navigation:
@@ -65,7 +65,7 @@ using the control on the bottom left. A spot that has a wrong assignation will h
     4. Click "Export Spot Data" button.
     5. Click "Export Alignment Matrix" button.
         
-    ![](images/export.png)
+    [[images/export.png]]
 
 ### Output Data Formats
 The exported data is available a tab-delimited file formatted as so (for the selected spots):
