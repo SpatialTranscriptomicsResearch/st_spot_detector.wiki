@@ -29,7 +29,7 @@ able to align both images.
     2. Move the selected layer around with left-click.
     3. Pan around the images with right-click (or Ctrl+click).
         Use the scroll-wheel or the zoom buttons to zoom.
-    4. Select the type of adjustment to apply in Tools (Move or rotate).
+    4. Select the type of transformation to apply in "Tools" (Move or rotate).
     5. Adjustments will be layered and they can be disabled/enabled.
     6. Add adjustments (opacity, brightness, contrast, etc..) trough the Adjustments tool box so to be able to see the reference points better.
 
@@ -47,13 +47,13 @@ using the control on the bottom left. A spot that has a wrong assignation will h
 
 1. The detected spots are initially shown in semi-transparent blue.
 2. Navigation:
-    1. Move around the image with right-click (or Ctrl+click).
+    1. Move around the image with Ctrl + left-click.
         Use the scroll-wheel or the zoom buttons to zoom.
     2. Select spots with left-click.
-        Add to the current selection by holding in shift and selecting additional spots.
-    3. Unselect spots by selecting an empty area.
-    4. Move selected spots with right click (or Ctrl+click).
-    5. Delete selected spots using the "Delete selected spots" button.  
+        Multiple selections will be added automatically.
+    3. Deselect spots with right-click or pressing the "Clear selection" button.
+    4. Delete selected spots using the "Delete selected spots" button.
+    5. Move/relocate spots with left or right click.
 3. If the HE image has been uploaded, then spots within the tissue boundaries can be automatically selected by clicking on the "Select spots within tissue" button.
 4. Missing spots may be added by clicking the "Add Spots" button and left-clicking where they should be placed.
     Return to the selection mode by clicking on the "Go back" button.
